@@ -1,0 +1,47 @@
+{
+  "seed": 7,
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "name": "shots-exist",
+      "ok": true,
+      "evidence": "01-cover.jpg 126438 B sha 496ad04cc670… | 02-night.jpg 121599 B sha 1b468f1b8f8a… | 03-ledger.jpg 136214 B sha 619c3776804e… | 04-dawn.jpg 84924 B sha 8273c3094434…"
+    },
+    {
+      "name": "dossier-runs",
+      "ok": true,
+      "evidence": "exit 0, dossier.json makefun/dossier/v1, 4 images (cover 0), mismatches: none"
+    },
+    {
+      "name": "sim-record-match",
+      "ok": true,
+      "evidence": "record steps 1680 events 35 final HEALTH 87 HUNGER 78 WARMTH 76 — matches runSim(7)"
+    },
+    {
+      "name": "no-eval-network",
+      "ok": true,
+      "evidence": "no eval/Function/Math.random/fetch/XHR/WebSocket in game/ or main.ts"
+    },
+    {
+      "name": "scale-numbers",
+      "ok": true,
+      "evidence": "32 recipes (4 categories) · 8 named creatures · 7 days · beacon 3/5 · WOOD 118 STONE 74 BERRIES 63 CRAFTED 14 WOLVES REPELLED 11"
+    },
+    {
+      "name": "one-save-state",
+      "ok": true,
+      "evidence": "save state DAY 7 20:00 — HEALTH 87 HUNGER 78 WARMTH 76 — WOOD 24 STONE 17 BERRIES 12"
+    },
+    {
+      "name": "game-files",
+      "ok": true,
+      "evidence": "index.html 502 B · game/ 12 files, 742510 B"
+    },
+    {
+      "name": "main-ts-authored",
+      "ok": true,
+      "evidence": "GREYMAW header + GAME_DIR/SHOTS_DIR constants + no starter text"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "seed": 7,
+  "days": 7,
+  "result": "DAY 7 — ALIVE AT THE FIRE",
+  "steps": 1680,
+  "eventCount": 35,
+  "final": {
+    "day": 7,
+    "hour": 20,
+    "health": 87,
+    "hunger": 78,
+    "warmth": 76,
+    "wood": 24,
+    "stone": 17,
+    "berries": 12,
+    "herbs": 9,
+    "fish": 6,
+    "meat": 4,
+    "hide": 5,
+    "bone": 3,
+    "resin": 2,
+    "charcoal": 4,
+    "fireLit": true,
+    "fireFuel": 10,
+    "shelterBuilt": true,
+    "beaconStage": 3
+  },
+  "totals": {
+    "days": 7,
+    "woodGathered": 118,
+    "stoneGathered": 74,
+    "berriesGathered": 63,
+    "herbsGathered": 31,
+    "fishCaught": 24,
+    "meatGathered": 18,
+    "crafted": 14,
+    "wolvesRepelled": 11,
+    "nightsSurvived": 6,
+    "creaturesMet": 8,
+    "bossHits": 3,
+    "trapsSprung": 4,
+    "beaconBuilt": 3
+  },
+  "firelight": {
+    "midday": {
+      "fuel": 4,
+      "radius": 6
+    },
+    "dusk": {
+      "fuel": 10,
+      "radius": 12
+    },
+    "night": {
+      "fuel": 6,
+      "radius": 9,
+      "wolvesAt": 11,
+      "dawnIn": "1:58"
+    },
+    "dawn": {
+      "fuel": 5,
+      "radius": 9
+    },
+    "steps": [
+      12,
+      9,
+      6,
+      3
+    ]
+  },
+  "boss": {
+    "name": "GREYMAW",
+    "next": "LUNGE AT THE FIRE",
+    "turns": 2,
+    "damage": 12
+  },
+  "beacon": {
+    "stage": 3,
+    "stages": 5
+  },
+  "creatures": [
+    {
+      "name": "GREYMAW",
+      "kind": "BOSS — ALPHA WOLF",
+      "count": 1
+    },
+    {
+      "name": "RUST",
+      "kind": "PACK WOLF",
+      "count": 3
+    },
+    {
+      "name": "SABLE",
+      "kind": "PACK WOLF",
+      "count": 3
+    },
+    {
+      "name": "FROST",
+      "kind": "PACK WOLF",
+      "count": 2
+    },
+    {
+      "name": "BRISTLEBACK",
+      "kind": "BOAR",
+      "count": 2
+    },
+    {
+      "name": "MURK",
+      "kind": "RAVEN",
+      "count": 4
+    },
+    {
+      "name": "OLD THORN",
+      "kind": "BEAR",
+      "count": 1
+    },
+    {
+      "name": "WILLOW WISP",
+      "kind": "NIGHT WISP",
+      "count": 3
+    }
+  ],
+  "crafted": [
+    {
+      "id": "axe",
+      "name": "AXE",
+      "cat": "TOOLS",
+      "cost": {
+        "WOOD": 4,
+        "STONE": 2
+      },
+      "effect": "fells pines — 2x wood"
+    },
+    {
+      "id": "campfire",
+      "name": "CAMPFIRE",
+      "cat": "STRUCTURES",
+      "cost": {
+        "WOOD": 6,
+        "STONE": 7
+      },
+      "effect": "warmth + light, FIRELIGHT 12m — loads 5 fuel"
+    },
+    {
+      "id": "torch",
+      "name": "TORCH",
+      "cat": "TOOLS",
+      "cost": {
+        "WOOD": 2
+      },
+      "effect": "carry the light out past the fire"
+    },
+    {
+      "id": "shelter",
+      "name": "SHELTER",
+      "cat": "STRUCTURES",
+      "cost": {
+        "WOOD": 8,
+        "STONE": 7
+      },
+      "effect": "sleep safe — warmth holds overnight"
+    },
+    {
+      "id": "spear",
+      "name": "SPEAR",
+      "cat": "TOOLS",
+      "cost": {
+        "WOOD": 4,
+        "STONE": 2
+      },
+      "effect": "repel wolves at the fire edge — 12 damage"
+    },
+    {
+      "id": "fishing_rod",
+      "name": "FISHING ROD",
+      "cat": "TOOLS",
+      "cost": {
+        "WOOD": 3,
+        "HERBS": 1
+      },
+      "effect": "fish the lake — +2 FISH a day"
+    },
+    {
+      "id": "knife",
+      "name": "KNIFE",
+      "cat": "TOOLS",
+      "cost": {
+        "WOOD": 1,
+        "STONE": 1
+      },
+      "effect": "skins hides — +1 HIDE per wolf"
+    },
+    {
+      "id": "hammer",
+      "name": "HAMMER",
+      "cat": "TOOLS",
+      "cost": {
+        "WOOD": 2,
+        "STONE": 3
+      },
+      "effect": "builds twice as fast — beacon +1 stage"
+    },
+    {
+      "id": "woodpile",
+      "name": "WOODPILE",
+      "cat": "STRUCTURES",
+      "cost": {
+        "WOOD": 3
+      },
+      "effect": "dry wood — fire burns +1 night"
+    },
+    {
+      "id": "drying_rack",
+      "name": "DRYING RACK",
+      "cat": "STRUCTURES",
+      "cost": {
+        "WOOD": 3,
+        "STONE": 1
+      },
+      "effect": "dry meat — +1 MEAT keeps a day"
+    },
+    {
+      "id": "herb_tea",
+      "name": "HERB TEA",
+      "cat": "FOOD",
+      "cost": {
+        "HERBS": 1
+      },
+      "effect": "brew — +4 WARMTH"
+    },
+    {
+      "id": "cooked_meat",
+      "name": "COOKED MEAT",
+      "cat": "FOOD",
+      "cost": {
+        "MEAT": 1
+      },
+      "effect": "eat — +8 HUNGER"
+    },
+    {
+      "id": "beacon",
+      "name": "SIGNAL BEACON",
+      "cat": "STRUCTURES",
+      "cost": {
+        "WOOD": 12,
+        "STONE": 9,
+        "RESIN": 2
+      },
+      "effect": "rescue at dawn — 5 stages, built 3/5"
+    },
+    {
+      "id": "spike_trap",
+      "name": "SPIKE TRAP",
+      "cat": "STRUCTURES",
+      "cost": {
+        "WOOD": 3,
+        "STONE": 1
+      },
+      "effect": "a wolf that steps in takes 8 damage"
+    }
+  ],
+  "saveStateMatches": true,
+  "totalsMatch": true,
+  "events": [
+    {
+      "day": 1,
+      "t": "dawn",
+      "text": "DAY 1 — gathered WOOD 15 · STONE 9 · BERRIES 7 · HERBS 3 · FISH 2"
+    },
+    {
+      "day": 1,
+      "t": "midday",
+      "text": "CRAFTED AXE — 4 WOOD · 2 STONE (fells pines — 2x wood)"
+    },
+    {
+      "day": 1,
+      "t": "midday",
+      "text": "CRAFTED CAMPFIRE — 6 WOOD · 7 STONE (warmth + light, FIRELIGHT 12m — loads 5 fuel)"
+    },
+    {
+      "day": 1,
+      "t": "dusk",
+      "text": "First pine felled. Campfire lit as the light fails. The beacon rises one stage."
+    },
+    {
+      "day": 1,
+      "t": "night",
+      "text": "WOLVES — 1 REPELLED · FIRELIGHT 12m · GREYMAW NEXT: PROWL THE TREELINE · −6 HEALTH"
+    },
+    {
+      "day": 2,
+      "t": "dawn",
+      "text": "DAY 2 — gathered WOOD 16 · STONE 10 · BERRIES 8 · HERBS 3 · FISH 3"
+    },
+    {
+      "day": 2,
+      "t": "midday",
+      "text": "CRAFTED TORCH — 2 WOOD (carry the light out past the fire)"
+    },
+    {
+      "day": 2,
+      "t": "midday",
+      "text": "CRAFTED SHELTER — 8 WOOD · 7 STONE (sleep safe — warmth holds overnight)"
+    },
+    {
+      "day": 2,
+      "t": "morning",
+      "text": "BREWED 2 HERB TEA — +8 WARMTH"
+    },
+    {
+      "day": 2,
+      "t": "night",
+      "text": "WOLVES — 1 REPELLED · FIRELIGHT 12m · GREYMAW NEXT: LUNGE AT THE FIRE · −5 HEALTH"
+    },
+    {
+      "day": 3,
+      "t": "dawn",
+      "text": "DAY 3 — gathered WOOD 17 · STONE 11 · BERRIES 9 · HERBS 4 · FISH 3"
+    },
+    {
+      "day": 3,
+      "t": "midday",
+      "text": "CRAFTED SPEAR — 4 WOOD · 2 STONE (repel wolves at the fire edge — 12 damage)"
+    },
+    {
+      "day": 3,
+      "t": "midday",
+      "text": "CRAFTED FISHING ROD — 3 WOOD · 1 HERBS (fish the lake — +2 FISH a day)"
+    },
+    {
+      "day": 3,
+      "t": "afternoon",
+      "text": "BRISTLEBACK charged the woodpile — spear held, +1 HIDE, +2 MEAT · ATE BERRY STEW — +10 HUNGER, +2 HEALTH"
+    },
+    {
+      "day": 3,
+      "t": "night",
+      "text": "WOLVES — 2 REPELLED · FIRELIGHT 9m · GREYMAW NEXT: LUNGE AT THE FIRE · −5 HEALTH"
+    },
+    {
+      "day": 4,
+      "t": "dawn",
+      "text": "DAY 4 — gathered WOOD 16 · STONE 10 · BERRIES 9 · HERBS 4 · FISH 4"
+    },
+    {
+      "day": 4,
+      "t": "midday",
+      "text": "CRAFTED KNIFE — 1 WOOD · 1 STONE (skins hides — +1 HIDE per wolf)"
+    },
+    {
+      "day": 4,
+      "t": "midday",
+      "text": "CRAFTED HAMMER — 2 WOOD · 3 STONE (builds twice as fast — beacon +1 stage)"
+    },
+    {
+      "day": 4,
+      "t": "morning",
+      "text": "MURK stole 2 BERRIES from the drying rack — the rack gets a lid · ATE COOKED FISH — +6 HUNGER"
+    },
+    {
+      "day": 4,
+      "t": "night",
+      "text": "WOLVES — 2 REPELLED · FIRELIGHT 12m · GREYMAW NEXT: HOWL — CALL THE PACK · −6 HEALTH"
+    },
+    {
+      "day": 5,
+      "t": "dawn",
+      "text": "DAY 5 — gathered WOOD 18 · STONE 11 · BERRIES 10 · HERBS 5 · FISH 4"
+    },
+    {
+      "day": 5,
+      "t": "midday",
+      "text": "CRAFTED WOODPILE — 3 WOOD (dry wood — fire burns +1 night)"
+    },
+    {
+      "day": 5,
+      "t": "midday",
+      "text": "CRAFTED DRYING RACK — 3 WOOD · 1 STONE (dry meat — +1 MEAT keeps a day)"
+    },
+    {
+      "day": 5,
+      "t": "dusk",
+      "text": "OLD THORN crossed the lake ice and left — too big for the fire to hold · POULTICE — +10 HEALTH"
+    },
+    {
+      "day": 5,
+      "t": "night",
+      "text": "WOLVES — 1 REPELLED · FIRELIGHT 9m · GREYMAW NEXT: HOWL — CALL THE PACK · −4 HEALTH"
+    },
+    {
+      "day": 6,
+      "t": "dawn",
+      "text": "DAY 6 — gathered WOOD 17 · STONE 11 · BERRIES 10 · HERBS 5 · FISH 4"
+    },
+    {
+      "day": 6,
+      "t": "midday",
+      "text": "CRAFTED HERB TEA — 1 HERBS (brew — +4 WARMTH)"
+    },
+    {
+      "day": 6,
+      "t": "midday",
+      "text": "CRAFTED COOKED MEAT — 1 MEAT (eat — +8 HUNGER)"
+    },
+    {
+      "day": 6,
+      "t": "night",
+      "text": "WILLOW WISP drifted through the camp — cold light, no harm, the fire held · BONE BROTH — +6 HEALTH, +4 WARMTH · ATE COOKED MEAT — +8 HUNGER"
+    },
+    {
+      "day": 6,
+      "t": "night",
+      "text": "WOLVES — 2 REPELLED · FIRELIGHT 9m · GREYMAW NEXT: TEST THE SPIKES · −5 HEALTH"
+    },
+    {
+      "day": 7,
+      "t": "dawn",
+      "text": "DAY 7 — gathered WOOD 19 · STONE 12 · BERRIES 10 · HERBS 7 · FISH 4"
+    },
+    {
+      "day": 7,
+      "t": "midday",
+      "text": "CRAFTED SIGNAL BEACON — 12 WOOD · 9 STONE · 2 RESIN (rescue at dawn — 5 stages, built 3/5)"
+    },
+    {
+      "day": 7,
+      "t": "midday",
+      "text": "CRAFTED SPIKE TRAP — 3 WOOD · 1 STONE (a wolf that steps in takes 8 damage)"
+    },
+    {
+      "day": 7,
+      "t": "dusk",
+      "text": "Spear hafted. The beacon stands 3/5. The fire is stoked for the night to come."
+    },
+    {
+      "day": 7,
+      "t": "night",
+      "text": "WOLVES — 2 at the fire's edge, 2 REPELLED · AT 04:02 THE FIRE STOOD AT 9m, GREYMAW AT 11m, DAWN IN 1:58 · GREYMAW NEXT: LUNGE AT THE FIRE · 2 TURNS · SPEAR HIT —12 · −5 HEALTH"
+    }
+  ]
+}
